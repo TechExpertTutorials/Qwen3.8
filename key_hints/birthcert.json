@@ -1,0 +1,28 @@
+{
+  "expected_key_values": [
+    "registration_district_no",
+    "certificate_no",
+    "hospital",
+    "full_name_of_child",
+    "sex",
+    "are_parents_married",
+    "date_of_birth",
+    "father_full_name",
+    "father_residence",
+    "father_color_or_race",
+    "father_age",
+    "father_birthplace",
+    "father_occupation",
+    "mother_full_name",
+    "mother_residence",
+    "mother_color_or_race",
+    "mother_age",
+    "mother_birthplace",
+    "mother_occupation",
+    "physician_signature",
+    "physician_address",
+    "date_filed",
+    "county",
+    "township"
+  ]
+}

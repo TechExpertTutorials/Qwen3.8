@@ -1,0 +1,148 @@
+{
+  "document_type": "Utility Billing Statement",
+  "key_values": {
+    "biller": "City of Boise Utility Billing Services",
+    "amount_due": "65.00",
+    "due_date": "02/25/2024",
+    "statement_date": "02/01/2024",
+    "account_number": "1010010 00100101",
+    "service_address": "150 N CAPITOL BLVD, BOISE",
+    "total_charges": "$65.00",
+    "new_mailing_address": null
+  },
+  "checkboxes_and_marks": [],
+  "forbidden_marks": [],
+  "tables": [
+      [
+        {
+          "CURRENT ACTIVITY": "Previous Balance",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "$68.00"
+        },
+        {
+          "CURRENT ACTIVITY": "Payment - Thank You (01/25/24)",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "-$68.00"
+        },
+        {
+          "CURRENT ACTIVITY": "Subtotal",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "$0.00"
+        },
+        {
+          "CURRENT ACTIVITY": "TRASH AND RECYCLING",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": ""
+        },
+        {
+          "CURRENT ACTIVITY": "Residential Service",
+          "SERVICE FROM / T": "02/01/24 - 02/29/24",
+          "QTY": "1.00",
+          "USAGE": "29 days",
+          "RATE": "0.667",
+          "CHARGE": "$19.34"
+        },
+        {
+          "CURRENT ACTIVITY": "Rental Fee",
+          "SERVICE FROM / T": "02/01/24 - 02/29/24",
+          "QTY": "3.00",
+          "USAGE": "1 Month",
+          "RATE": "0.660",
+          "CHARGE": "$1.98"
+        },
+        {
+          "CURRENT ACTIVITY": "Franchise Fee",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "5%",
+          "CHARGE": "$1.07"
+        },
+        {
+          "CURRENT ACTIVITY": "Sales Tax",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "6%",
+          "CHARGE": "$0.12"
+        },
+        {
+          "CURRENT ACTIVITY": "Subtotal",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "$22.51"
+        },
+        {
+          "CURRENT ACTIVITY": "WATER RENEWAL(SEWER)",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": ""
+        },
+        {
+          "CURRENT ACTIVITY": "Base Fee",
+          "SERVICE FROM / T": "02/01/24 - 02/29/24",
+          "QTY": "1.00",
+          "USAGE": "1 Month",
+          "RATE": "9.570",
+          "CHARGE": "$9.57"
+        },
+        {
+          "CURRENT ACTIVITY": "Usage",
+          "SERVICE FROM / T": "02/01/24 - 02/29/24",
+          "QTY": "5.13",
+          "USAGE": "CCF",
+          "RATE": "6.280",
+          "CHARGE": "$32.21"
+        },
+        {
+          "CURRENT ACTIVITY": "Subtotal",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "$41.78"
+        },
+        {
+          "CURRENT ACTIVITY": "Donation",
+          "SERVICE FROM / T": "02/01/24",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "$0.71"
+        },
+        {
+          "CURRENT ACTIVITY": "Subtotal",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "$0.71"
+        },
+        {
+          "CURRENT ACTIVITY": "Total Charges:",
+          "SERVICE FROM / T": "",
+          "QTY": "",
+          "USAGE": "",
+          "RATE": "",
+          "CHARGE": "$65.00"
+        }
+      ]
+  ],
+  "extracted_text": "City of Boise Utility Billing Services Amount Due 65.00 Due Date 02/25/2024 Statement Date 02/01/2024 Account # 1010010 00100101 150 N CAPITOL BLVD, BOISE Residential Service $19.34 Rental Fee $1.98 Franchise Fee $1.07 Sales Tax $0.12 Base Fee $9.57 Usage $32.21 Donation $0.71 Total Charges $65.00"
+}

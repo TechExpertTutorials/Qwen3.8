@@ -1,0 +1,12 @@
+{
+  "expected_key_values": [
+    "biller",
+    "amount_due",
+    "due_date",
+    "statement_date",
+    "account_number",
+    "service_address",
+    "total_charges",
+    "new_mailing_address"
+  ]
+}

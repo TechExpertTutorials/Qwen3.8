@@ -1,0 +1,36 @@
+{
+  "document_type": "Medical Certificate and Student Pilot Certificate",
+  "key_values": {
+    "form_id": "FF-0141154",
+    "class_handwritten": "123",
+    "last_name": "Johnny",
+    "first_name": "Appleseed",
+    "middle_name": null,
+    "ssn": "123-56-7890",
+    "address": "123 Main Street",
+    "city": "New York",
+    "state_country": "USA",
+    "zip_code": null,
+    "date_of_birth": "01/01/1951",
+    "color_of_hair": "Brown",
+    "color_of_eyes": "Brown",
+    "sex": "M",
+    "occupation": null,
+    "employer": null,
+    "total_pilot_time_to_date": "100",
+    "total_pilot_time_past_6_months": "100",
+    "date_of_last_faa_medical_application": null,
+    "crossed_out_shaded_area": null
+  },
+  "checkboxes_and_marks": [
+    "Flight Engineer",
+    "13. Has Your FAA Airman Medical Certificate Ever Been Denied, Suspended, or Revoked? - No (circled)",
+    "17.a. Do You Currently Use Any Medication? - No (circled)"
+  ],
+  "forbidden_marks": [
+    "Diagonal cross-out marks in shaded left column",
+    "Margin scribble outside active fields"
+  ],
+  "tables": [],
+  "extracted_text": "Applicant Must Complete ALL 20 Items Medical Certificate and Student Pilot Certificate FF-014154 123 Class Johnny Appleseed 123-56-7890 123 Main Street New York USA 01/01/1951 Brown Brown M Flight Engineer 100 100"
+}

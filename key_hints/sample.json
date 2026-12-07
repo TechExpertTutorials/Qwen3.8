@@ -1,0 +1,9 @@
+{
+  "expected_key_values": [
+    "formula",
+    "sample_id",
+    "voltage_v",
+    "temp_in_c",
+    "status"
+  ]
+}

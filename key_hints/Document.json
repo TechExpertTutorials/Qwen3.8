@@ -1,0 +1,24 @@
+{
+  "expected_key_values": [
+    "form_id",
+    "class_handwritten",
+    "last_name",
+    "first_name",
+    "middle_name",
+    "ssn",
+    "address",
+    "city",
+    "state_country",
+    "zip_code",
+    "date_of_birth",
+    "color_of_hair",
+    "color_of_eyes",
+    "sex",
+    "occupation",
+    "employer",
+    "total_pilot_time_to_date",
+    "total_pilot_time_past_6_months",
+    "date_of_last_faa_medical_application",
+    "crossed_out_shaded_area"
+  ]
+}

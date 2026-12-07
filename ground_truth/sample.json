@@ -1,0 +1,44 @@
+{
+  "document_type": "Laboratory Calibration Report",
+  "extracted_text": "Q4 LABORATORY CALIBRATION REPORT\nDocument ID: LAB-2026-089\n\nAll sensor measurements were verified under standard temperature conditions.\n\nFormula: P(A|B) = (P(B|A) * P(A)) / P(B)\n\nSample ID | Voltage (V) | Temp (C) | Status\nS-101 | 5.02 | 22.4 | PASS\nS-102 | 4.98 | 22.6 | PASS\nS-103 | 5.15 | 23.1 | REVIEW\nS-104 | 5.00 | 22.5 | PASS\n\nAPPROVED ★ VERIFIED 2026",
+  "key_values": {
+    "document_id": "LAB-2026-089",
+    "report_period": "Q4",
+    "verification_status": "VERIFIED",
+    "verification_year": "2026"
+  },
+  "checkboxes_and_marks": [
+    "Red circular stamp: APPROVED ★ VERIFIED 2026"
+  ],
+  "tables": [
+    [
+      {
+        "Sample ID": "S-101",
+        "Voltage (V)": "5.02",
+        "Temp (C)": "22.4",
+        "Status": "PASS"
+      },
+      {
+        "Sample ID": "S-102",
+        "Voltage (V)": "4.98",
+        "Temp (C)": "22.6",
+        "Status": "PASS"
+      },
+      {
+        "Sample ID": "S-103",
+        "Voltage (V)": "5.15",
+        "Temp (C)": "23.1",
+        "Status": "REVIEW"
+      },
+      {
+        "Sample ID": "S-104",
+        "Voltage (V)": "5.00",
+        "Temp (C)": "22.5",
+        "Status": "PASS"
+      }
+    ]
+  ],
+  "notes_or_uncertainties": [
+    "Document is slightly rotated counterclockwise and has a soft drop shadow around the page."
+  ]
+}

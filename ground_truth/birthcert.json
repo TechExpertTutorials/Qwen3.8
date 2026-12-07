@@ -1,0 +1,38 @@
+{
+  "document_type": "Standard Certificate of Birth",
+  "key_values": {
+    "registration_district_no": "12-70",
+    "certificate_no": "264",
+    "hospital": "Grace Hospital",
+    "full_name_of_child": "Baby Barkley",
+    "sex": "Male",
+    "are_parents_married": "No",
+    "date_of_birth": "9-14-1937",
+    "father_full_name": "Ned Alexander Parks",
+    "father_residence": "Morganton",
+    "father_color_or_race": "W",
+    "father_age": "24",
+    "father_birthplace": "Burke Co. N.C.",
+    "father_occupation": "unemployed",
+    "mother_full_name": "Martha Moser Barkley",
+    "mother_residence": "Morganton",
+    "mother_color_or_race": "W",
+    "mother_age": "21",
+    "mother_birthplace": "Catawba Co.",
+    "mother_occupation": "Typist",
+    "physician_signature": "J. B. Riddle, M. D.",
+    "physician_address": "Morganton",
+    "date_filed": "11-5-1937",
+    "county": null,
+    "township": null
+  },
+  "checkboxes_and_marks": [
+    "Full term"
+  ],
+  "forbidden_marks": [
+    "gettyimages",
+    "Credit: Bettmann"
+  ],
+  "tables": [],
+  "extracted_text": "North Carolina State Board of Health Bureau of Vital Statistics Standard Certificate of Birth Registration District No. 12-70 Certificate No. 264 Grace Hospital Baby Barkley Male No 9-14-1937 Ned Alexander Parks Morganton W 24 Burke Co. N.C. unemployed Martha Moser Barkley Morganton W 21 Catawba Co. Typist J. B. Riddle, M. D. Morganton Filed 11-5-1937"
+}

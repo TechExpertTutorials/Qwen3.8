@@ -1,0 +1,66 @@
+{
+  "document_type": "Retail / Restaurant Receipt",
+  "key_values": {
+    "store_name": "Quick 73",
+    "merchant_name": "Smoke City Market",
+    "address": "5242 Van Nuys BLVD, Sherman Oaks, CA 91401",
+    "phone": "818.855.1280",
+    "server": "Rebecca B",
+    "station": "S1",
+    "printed_by": "Rebecca B",
+    "receipt_id": "234673 #1",
+    "date": "Jun 26, 15:04:55 PM",
+    "subtotal": "$59.11",
+    "tax_label": "CA Sales Tax",
+    "tax": "$5.32",
+    "total": "$64.43",
+    "payment_method": "Wells Fargo",
+    "payment_amount": "$64.43",
+    "change": "$0.00",
+    "website": "www.smokecitymarket.com",
+    "review_url": "www.zagat.com/r/smoke-city-market-van-nuy"
+  },
+  "checkboxes_and_marks": [],
+  "forbidden_marks": [],
+  "tables": [
+    [
+      {
+        "qty": "1",
+        "item": "Beef Ribs",
+        "modifier": "Weight: 1.89 lbs @ $19.50/lbs",
+        "amount": "$36.86"
+      },
+      {
+        "qty": "1",
+        "item": "Pulled Pork Sand",
+        "modifier": "*Reg",
+        "amount": "$8.50"
+      },
+      {
+        "qty": "1",
+        "item": "Creamed Corn[Small]",
+        "modifier": "",
+        "amount": "$3.35"
+      },
+      {
+        "qty": "1",
+        "item": "Longhorn Mac & Cheese[sm]",
+        "modifier": "",
+        "amount": "$4.20"
+      },
+      {
+        "qty": "1",
+        "item": "Chocolate Cake[Slice]",
+        "modifier": "",
+        "amount": "$3.95"
+      },
+      {
+        "qty": "1",
+        "item": "Fountain Soda",
+        "modifier": "",
+        "amount": "$2.25"
+      }
+    ]
+  ],
+  "extracted_text": "Quick 73 Smoke City Market 5242 Van Nuys BLVD Sherman Oaks, CA 91401 818.855.1280 Server: Rebecca B S1 Printed By: Rebecca B Jun 26, 15 04:55 PM ID: 234673 #1 1 Beef Ribs $36.86 Weight: 1.89 lbs @ $19.50/lbs 1 Pulled Pork Sand $8.50 1 *Reg $0.00 1 Creamed Corn[Small] $3.35 1 Longhorn Mac & Cheese[sm] $4.20 1 Chocolate Cake[Slice] $3.95 1 Fountain Soda $2.25 Subtotal $59.11 CA Sales Tax $5.32 Total $64.43 Wells Fargo $64.43 Change $0.00 Thank You for Visiting Please visit our website: www.smokecitymarket.com Enjoy our BBQ? 'Like' us on facebook and Yelp Please rate us on Zagat www.zagat.com/r/smoke-city-market-van-nuy"
+}
